@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AR app</string>
+    <string name="permission_title">Camera Permission Required</string>
+    <string name="permission_initial_message">This app needs camera access to provide augmented reality features. Please grant camera permission to continue.</string>
+    <string name="permission_rationale_message">Camera access is essential for AR functionality. The app cannot work without it.</string>
+    <string name="permission_denied_message">Permission denied. Camera access is required to use this app.</string>
+    <string name="permission_denied_forever_message">Permission permanently denied. Please enable camera permission in app settings to continue.</string>
+    <string name="request_permission">Grant Camera Access</string>
+    <string name="camera_icon_desc">Camera icon</string>
+</resources>
